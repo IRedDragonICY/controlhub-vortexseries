@@ -1,1 +1,6 @@
 /target
+/src/controlhub-vortexseries
+/controlhub-vortexseries
+/pkg
+*.pkg.tar.zst
+*.pkg.tar.xz
