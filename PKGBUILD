@@ -10,8 +10,10 @@ depends=('electron')
 makedepends=('cargo' 'git')
 provides=('controlhub-vortexseries')
 conflicts=('controlhub-vortexseries')
-source=("git+https://github.com/IRedDragonICY/controlhub-vortexseries.git")
-sha256sums=('SKIP')
+source=("git+https://github.com/IRedDragonICY/controlhub-vortexseries.git"
+        "LICENSE")
+sha256sums=('SKIP'
+            'SKIP')
 
 pkgver() {
   cd "$srcdir/controlhub-vortexseries"
@@ -42,5 +44,5 @@ DESKTOPEOF
 
   install -Dm 644 controlhub-vortexseries.desktop -t "${pkgdir}/usr/share/applications"
   install -Dm 644 assets/img/light/global/logo.png "${pkgdir}/usr/share/pixmaps/controlhub-vortexseries.png"
-  install -Dm 644 LICENSE -t "${pkgdir}/usr/share/licenses/${pkgname}"
+  install -Dm 644 "$srcdir/LICENSE" -t "${pkgdir}/usr/share/licenses/${pkgname}"
 }
