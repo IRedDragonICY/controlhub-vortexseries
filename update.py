@@ -8,12 +8,14 @@ project_dir = "/home/ireddragonicy/Data/projects/controlhub-vortexseries"
 assets_dir = os.path.join(project_dir, "assets")
 
 def download(path):
+    # Hilangkan tanda '?' beserta string di belakangnya (seperti ?t=123) untuk nama file lokal
+    clean_path = path.split('?')[0]
     url = base_url + path
-    dest = os.path.join(assets_dir, path)
+    dest = os.path.join(assets_dir, clean_path)
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     try:
         urllib.request.urlretrieve(url, dest)
-        print(f"Downloaded: {path}")
+        print(f"Downloaded: {clean_path}")
         return True
     except Exception as e:
         if os.path.exists(dest):
@@ -37,13 +39,35 @@ except Exception as e:
 
 paths_to_try = set()
 
-# Read all JS/CSS to find hidden assets
+# Read all JS/CSS to find hidden assets and CLEAN UP query parameters automatically
 for root, dirs, files in os.walk(assets_dir):
     for f in files:
         if f.endswith('.js') or f.endswith('.css'):
-            content = open(os.path.join(root, f), 'r', encoding='utf-8', errors='ignore').read()
-            matches = re.findall(r'(?:img|lang|fonts|assets)/[a-zA-Z0-9_/-]+\.(?:png|jpg|jpeg|json|css|ttf|woff|woff2|ico|svg)', content)
-            paths_to_try.update(matches)
+            file_path = os.path.join(root, f)
+            try:
+                with open(file_path, 'r', encoding='utf-8', errors='ignore') as file:
+                    content = file.read()
+                
+                # Match paths with optional query parameters e.g., font.ttf?t=123
+                matches = re.findall(r'(?:img|lang|fonts|assets)/[a-zA-Z0-9_/-]+\.(?:png|jpg|jpeg|json|css|ttf|woff|woff2|ico|svg)(?:\?[a-zA-Z0-9_=-]+)?', content)
+                
+                modified = False
+                for match in matches:
+                    clean_path = match.split('?')[0]
+                    # Kita ingin mendownload path yang sudah bersih
+                    paths_to_try.add(clean_path)
+                    
+                    # Jika ada query parameter (?), replace isi file CSS/JS dengan path yang bersih
+                    if '?' in match:
+                        content = content.replace(match, clean_path)
+                        modified = True
+                        
+                if modified:
+                    with open(file_path, 'w', encoding='utf-8') as file:
+                        file.write(content)
+                    print(f"Cleaned query parameters in: {f}")
+            except Exception as e:
+                print(f"Error processing {f}: {e}")
 
 # Add common UI images dynamically loaded by JS
 for i in range(1, 20):
@@ -90,5 +114,5 @@ for path in sorted(paths_to_try):
     
 print("Assets synced. Rebuilding Rust application to embed new assets...")
 os.system(f"touch {os.path.join(project_dir, 'src/main.rs')}")
-subprocess.run(["cargo", "+nightly", "build", "--release"], cwd=project_dir, check=True)
+subprocess.run(["cargo", "build", "--release"], cwd=project_dir, check=True)
 print("Update complete! You can run your controlhub-vortexseries app.")
