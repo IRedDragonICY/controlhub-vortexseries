@@ -2,6 +2,9 @@
 name = "controlhub-vortexseries"
 version = "0.1.0"
 edition = "2021"
+description = "An ultra-lightweight, fully offline desktop client for Vortex Series mice"
+license = "0BSD"
+repository = "https://github.com/IRedDragonICY/controlhub-vortexseries"
 
 [dependencies]
 axum = "0.7.5"
