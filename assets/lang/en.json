@@ -1,0 +1,1370 @@
+{
+  "Language": "English",
+  "mouse": {
+    "home": {
+      "Welcome": "Welcome to Control HUB WEB",
+      "SelectDevice": "Here you can set up your device. Including buttons, sensor, lights and others",
+      "SupportSystem": "Support Windows,macOS,Linux and other operating systems",
+      "SupportBrowser": "Support access through browsers such as Google Chrome, Microsoft Edge, Opera, etc",
+      "Connect": "Connect Device + ",
+      "OperationTips": "How to use: Click <Connect device> →Select USB device →Click <Connect> →Enter into device control homepage.",
+      "PairButtonTips": "Pair new receiver",
+      "Version": "Version:",
+      "PairTips": "Plug in new receiver →Click space key →In the pop-up window,select the receiver →Connect →Start pairing."
+    },
+    "key": {
+      "KeyOptions": [
+        {
+          "value": "1",
+          "label": "Button",
+          "children": [
+            {
+              "value": "0x0100",
+              "label": "Left Click"
+            },
+            {
+              "value": "0x0200",
+              "label": "Right Click"
+            },
+            {
+              "value": "0x0400",
+              "label": "Wheel Click"
+            },
+            {
+              "value": "0x0800",
+              "label": "Backward"
+            },
+            {
+              "value": "0x1000",
+              "label": "Forward"
+            }
+          ]
+        },
+        {
+          "value": "7",
+          "label": "Polling rate switch"
+        },
+        {
+          "value": "4",
+          "label": "Fire key"
+        },
+        {
+          "value": "5",
+          "label": "Combo key"
+        },
+        {
+          "value": "0",
+          "label": "Disable"
+        },
+        {
+          "value": "3",
+          "label": "Scroll Left/Right",
+          "children": [
+            {
+              "value": "0x0100",
+              "label": "Scroll Left"
+            },
+            {
+              "value": "0x0200",
+              "label": "Scroll Right"
+            }
+          ]
+        },
+        {
+          "value": "B",
+          "label": "Scroll Up/Down",
+          "children": [
+            {
+              "value": "0x0100",
+              "label": "Scroll Up"
+            },
+            {
+              "value": "0x0200",
+              "label": "Scroll Down"
+            }
+          ]
+        },
+        {
+          "value": "2",
+          "label": "DPI Switch",
+          "children": [
+            {
+              "value": "0x0100",
+              "label": "DPI loop"
+            },
+            {
+              "value": "0x0200",
+              "label": "DPI +"
+            },
+            {
+              "value": "0x0300",
+              "label": "DPI -"
+            }
+          ]
+        },
+        {
+          "value": "1005",
+          "label": "Multimedia",
+          "children": [
+            {
+              "value": "0x0183",
+              "label": "Media player"
+            },
+            {
+              "value": "0x00CD",
+              "label": "Play/Pause"
+            },
+            {
+              "value": "0x00B5",
+              "label": "Next Track"
+            },
+            {
+              "value": "0x00B6",
+              "label": "Previous Track"
+            },
+            {
+              "value": "0x00B7",
+              "label": "Stop Playback"
+            },
+            {
+              "value": "0x00E2",
+              "label": "Mute"
+            },
+            {
+              "value": "0x00E9",
+              "label": "Volume+"
+            },
+            {
+              "value": "0x00EA",
+              "label": "Volume-"
+            },
+            {
+              "value": "0x018A",
+              "label": "Email"
+            },
+            {
+              "value": "0x0192",
+              "label": "Calculator"
+            },
+            {
+              "value": "0x0194",
+              "label": "My Computer"
+            },
+            {
+              "value": "0x0223",
+              "label": "Homepage"
+            },
+            {
+              "value": "0x0221",
+              "label": "Search"
+            },
+            {
+              "value": "0x0225",
+              "label": "Next page"
+            },
+            {
+              "value": "0x0224",
+              "label": "Previous page"
+            },
+            {
+              "value": "0x0226",
+              "label": "Stop page"
+            },
+            {
+              "value": "0x0227",
+              "label": "Refresh page"
+            },
+            {
+              "value": "0x022A",
+              "label": "Favorites"
+            }
+          ]
+        },
+        {
+          "value": "6",
+          "label": "Macro",
+          "children": []
+        }
+      ],
+      "DialogKeepLeftKey": "Must keep left key.",
+      "MacroEmpty": "No macros available.",
+      "ProfileOptions": [
+        {
+          "value": 0,
+          "option": "Profile 1"
+        },
+        {
+          "value": 1,
+          "option": "Profile 2"
+        },
+        {
+          "value": 2,
+          "option": "Profile 3"
+        },
+        {
+          "value": 3,
+          "option": "Profile 4"
+        }
+      ],
+      "DialogDeviceUnsupport": "This device is not currently supported.",
+      "DialogEConfigMismatch": "The imported configuration does not match this device.",
+      "DialogConfigError": "The imported configuration is incorrect.",
+      "Import": "Import Configuration",
+      "Export": "Export Configuration",
+      "DialogFireKeyTimes": "Times (0-3)",
+      "DialogFireKeyInterval": "Interval (10-255)",
+      "DialogFireKeyTips": "When the number of times is set to 0, the key will keep sending signals when pressed and stop when released.",
+      "FirekeyTips": "Continuously click the left button according to the set interval and times.",
+      "DialogDebounceTips": "Warning: Reducing the delay may cause double - clicking of the key. If double - clicking occurs, please increase the delay time until it disappears.",
+      "DebounceTime": "Key Response Time",
+      "configName": "Configuration",
+      "System": "System",
+      "Special": "Special",
+      "Macro": "Macro"
+    },
+    "sensor": {
+      "DPISetting": "DPI Setting",
+      "dpiLevel": "Level",
+      "ReportRate": "Polling Rate",
+      "ReportRates": [
+        {
+          "value": 8,
+          "rate": 125,
+          "option": "125Hz"
+        },
+        {
+          "value": 4,
+          "rate": 250,
+          "option": "250Hz"
+        },
+        {
+          "value": 2,
+          "rate": 500,
+          "option": "500Hz"
+        },
+        {
+          "value": 1,
+          "rate": 1000,
+          "option": "1000Hz"
+        },
+        {
+          "value": 16,
+          "rate": 2000,
+          "option": "2000Hz"
+        },
+        {
+          "value": 32,
+          "rate": 4000,
+          "option": "4000Hz"
+        },
+        {
+          "value": 64,
+          "rate": 8000,
+          "option": "8000Hz"
+        }
+      ],
+      "SensorMode": "Select mode",
+      "SensorModeTips": " LP: Normal Mode HP: High - Performance Mode Corded: Ultra - Performance Mode. Automatically enters this mode when wired or wireless with a report rate > 1K.",
+      "SensorModeOptions": [
+        {
+          "value": 0,
+          "option": "LP"
+        },
+        {
+          "value": 1,
+          "option": "HP"
+        },
+        {
+          "value": 256,
+          "option": "Corded"
+        }
+      ],
+      "LOD": "LOD",
+      "LODTips": "Lift - Off Distance",
+      "LODOptions": [
+        {
+          "value": 3,
+          "option": "0.7 mm"
+        },
+        {
+          "value": 1,
+          "option": "1 mm"
+        },
+        {
+          "value": 2,
+          "option": "2 mm"
+        }
+      ],
+      "SensorSetting": "Sensor Setting",
+      "Performance": "Highest performance",
+      "PerformanceTips": "The sensor LED light is highlighted, and the sensor is in the highest - performance working mode.",
+      "PerformanceOptions": [
+        {
+          "value": 1,
+          "option": "10sec"
+        },
+        {
+          "value": 3,
+          "option": "30sec"
+        },
+        {
+          "value": 6,
+          "option": "1min"
+        },
+        {
+          "value": 12,
+          "option": "2min"
+        },
+        {
+          "value": 18,
+          "option": "3min"
+        },
+        {
+          "value": 30,
+          "option": "5min"
+        },
+        {
+          "value": 60,
+          "option": "10min"
+        },
+        {
+          "value": 90,
+          "option": "15min"
+        }
+      ],
+      "Ripple": "Ripple Control",
+      "RippleTips": "Ripple control",
+      "Angle": "Angle snapping",
+      "AngleTips": "Angle snapping",
+      "MotionSync": "Motion sync",
+      "MotionSyncTips": "Motion sync"
+    },
+    "macro": {
+      "Macro": "Macro",
+      "MacroList": "Macro List",
+      "NewMacro": "New Macro",
+      "Modify": "Modify",
+      "Delete": "Delete",
+      "KeyList": "Key List",
+      "StartRecord": "Start recording",
+      "StopRecord": "Stop recording",
+      "AutoDelay": "Auto insert delay",
+      "DefaultDelay": "Default delay",
+      "UntilThisReleased": "Cycle until this key is released.",
+      "UntilAnyPressed": "Cycle until any key is pressed.",
+      "UntilThisPressed": "Cycle until this key is pressed again.",
+      "CycleTimes": "Cycle Times",
+      "InsertEvent": "Insert command",
+      "InsertEventOptions": [
+        {
+          "command": 0,
+          "option": "Key Press"
+        },
+        {
+          "command": 1,
+          "option": "Key Release"
+        },
+        {
+          "command": 2,
+          "value": "0x040001",
+          "option": "Left Click"
+        },
+        {
+          "command": 3,
+          "value": "0x040002",
+          "option": "Right Click"
+        },
+        {
+          "command": 4,
+          "value": "0x040004",
+          "option": "Middle Click"
+        },
+        {
+          "command": 5,
+          "value": "0x040010",
+          "option": "Forward"
+        },
+        {
+          "command": 6,
+          "value": "0x040008",
+          "option": "Backward"
+        }
+      ],
+      "DialogSaveMacroFirst": "Please save the macro first.",
+      "DialogStopRecordFirst": "Please stop macro recording first.",
+      "DialogSameMacroName": "There is already a macro with the same name.",
+      "DialogSelectMacroFirst": "Please select a macro first.",
+      "DialogMaxMacroKey": "The number of macro keys has reached the upper limit.",
+      "DialogDeleteMacro": "Confirm deletion?",
+      "DialogInputMacroName": "Please enter the macro name.",
+      "macroHead": "Macro Name",
+      "executeType": "Execution Method",
+      "Keystroke": "Keystroke",
+      "Delay": "Delay (ms)"
+    },
+    "light": {
+      "DPIEffect": "DPI effect",
+      "DPIEffectOptions": [
+        {
+          "value": 0,
+          "option": "Off"
+        },
+        {
+          "value": 1,
+          "option": "Steady"
+        },
+        {
+          "value": 2,
+          "option": "Breathing"
+        }
+      ],
+      "Brightness": "Brightness",
+      "Speed": "Speed",
+      "LightMode": "Display light effects",
+      "LightModeOptions": [
+        {
+          "value": 0,
+          "option": "Off"
+        },
+        {
+          "value": 1,
+          "option": "Rainbow"
+        },
+        {
+          "value": 2,
+          "option": "Single Color Breath"
+        },
+        {
+          "value": 3,
+          "option": "Fixed Color"
+        },
+        {
+          "value": 4,
+          "option": "Neon"
+        },
+        {
+          "value": 5,
+          "option": "Rainbow Breath"
+        },
+        {
+          "value": 6,
+          "option": "Fixed Rainbow"
+        }
+      ],
+      "MovingOffLight": "Turn off decorative lights when moving.",
+      "LightOffTime": "Time until decorative lights turn off after stationary",
+      "LightOffTimeOptions": [
+        {
+          "value": 1,
+          "option": "10sec"
+        },
+        {
+          "value": 3,
+          "option": "30sec"
+        },
+        {
+          "value": 6,
+          "option": "1min"
+        },
+        {
+          "value": 12,
+          "option": "2min"
+        },
+        {
+          "value": 18,
+          "option": "3min"
+        },
+        {
+          "value": 30,
+          "option": "5min"
+        },
+        {
+          "value": 60,
+          "option": "10min"
+        },
+        {
+          "value": 90,
+          "option": "15min"
+        }
+      ],
+      "CustomColor": "Custom Color",
+      "Preview": "Preview",
+      "Preset": "Preset",
+      "receiverList": [
+        {
+          "value": 0,
+          "option": "Always Off"
+        },
+        {
+          "value": 1,
+          "option": "Wireless Connection Quality"
+        },
+        {
+          "value": 2,
+          "option": "Mouse Battery Level"
+        },
+        {
+          "value": 3,
+          "option": "Report Rate"
+        }
+      ],
+      "StatusDescriptionList": [
+        {
+          "option": "Good",
+          "value": "#42e81b"
+        },
+        {
+          "option": "Normal",
+          "value": "#f5b020"
+        },
+        {
+          "option": "Poor",
+          "value": "#f52c17"
+        }
+      ],
+      "receiver": "Receiver LED Indication Status",
+      "connectionStatus": "Connection Status",
+      "batteryHead": "Battery Level",
+      "default": "Default",
+      "PreviewLightsTips": "Preview diagram of indicator light status.",
+      "rate": "Report Rate",
+      "receiverLight": "Receiver Decorative Light",
+      "receiverStatusList": [
+        {
+          "value": 1,
+          "option": "Report Rate: ",
+          "info": "Red 125Hz, Blue 250Hz, Yellow 500Hz, Orange 1000Hz, Purple 2000Hz, Green 4000Hz, Cyan 8000Hz."
+        },
+        {
+          "value": 2,
+          "option": "Battery Level: ",
+          "info": "Green ≥ 75%, Orange < 75%, Red ≤ 15%."
+        },
+        {
+          "value": 3,
+          "option": "Battery Warning Only: ",
+          "info": "Red flashes only when the mouse battery is low."
+        }
+      ]
+    },
+    "AdvancedSettings": {
+      "SleepTime": "Mouse Sleep Time",
+      "SleepTimeTips": "When the mouse stops moving for longer than the set sleep time, it will enter sleep mode and all lights will turn off.",
+      "AngularMode": "Mouse Angle Mode",
+      "AngularModeTips": "When the mouse is moved at a certain tilt angle, it will still move in a straight line.",
+      "scanningTitle": "20K FPS Scanning Frame Rate",
+      "scanningTips": "The mouse scanning frame rate reaches 20,000 frames per second. A higher frame rate makes the mouse positioning more accurate, but it consumes more power.",
+      "dpiSensitivityTitle": "DPI Dynamic Sensitivity",
+      "dpiSensitivityTips": "When there is a need to precisely control the cursor, the mouse is usually set to a lower DPI. At this time, when the mouse is moved quickly, \nthe DPI will automatically increase to improve the cursor movement speed. When the mouse is moved slightly, the cursor can quickly reach the specified position. \nAt the same time, there are 3 preset curve configuration files that can be directly selected, and 1 set of custom configuration files that players can create according to their own game styles.",
+      "dpiModeTitle": "Select Mode",
+      "dpiModeTipsX": "Input Speed (Counts/ms)",
+      "dpiModeTipsY": "Output to Input Ratio",
+      "dpiModeOptions": [
+        {
+          "value": 1,
+          "option": "Classic"
+        },
+        {
+          "value": 2,
+          "option": "Natural"
+        },
+        {
+          "value": 3,
+          "option": "Jump"
+        },
+        {
+          "value": 0,
+          "option": "Custom"
+        }
+      ],
+      "LongDistance": "Long distance mode",
+      "LongDistanceTips": "In long-distance mode, when the distance is farther, the anti-interference ability and current power will be stronger, and the battery life will shorten."
+    },
+    "Settings": {
+      "Language": "Language",
+      "DeviceInfo": "Device Information",
+      "DongleVersion": "Receiver Firmware version: ",
+      "MouseVersion": "Mouse Firmware version: ",
+      "Restore": "Restore Settings",
+      "RestoreTitle": "Restore Settings",
+      "DialogRestore": "Are you sure you want to restore settings?",
+      "DialogRestoring": "The device is restoring settings. Please wait.",
+      "Theme": "Theme Color",
+      "LightTheme": "Light Theme",
+      "DarkTheme": "Dark Theme"
+    },
+    "pair": {
+      "Pair": "Pair",
+      "PairTool": "Pair Tool",
+      "StartPair": "Start Pairing",
+      "Pairing": "Pairing in Progress",
+      "PairSuccess": "Pairing Successful",
+      "PairFail": "Pairing Failed",
+      "DialogPairTips": "To open pairing mode, press the left, right, and middle button together for 3 seconds until the light flashes. Move the mouse closer to the reciever. Then，press the space bar or click <Start Pairing>"
+    },
+    "update": {
+      "Upgrade": "Firmware Update",
+      "UpgradeTips": "New firmware has been discovered. Please update it in time !",
+      "DialogUpgradeTips": "Friendly Reminder: \n1. During the upgrade process, do not remove the device or refresh the web page, otherwise the upgrade will fail and the device will not work properly.\n2. After the firmware upgrade is completed, the receiver needs to be re - paired; otherwise, the device will not work properly.\n3. The mouse needs to be in wired mode to complete the upgrade.",
+      "DialogUpgradeOperation": "Please follow these steps to perform the firmware upgrade:\n1. Press the Enter key on the keyboard, and a pop - up window will appear in the upper - left corner of the browser.\n2. Press the \"TAB\" and \"Up Arrow ↑\" keys on the keyboard to select the device.\n3. After selecting the device, press the Enter key again to start the firmware upgrade.",
+      "DialogUpgradeUpgrading": "The device is being upgraded.\nNote: Do not plug or unplug the device during the upgrade process to avoid upgrade failure.",
+      "DialogUpgradeRead": "I have read",
+      "DialogUpgradeStart": "Start Upgrade",
+      "DialogUpgradeSuccess": "Upgrade Successful",
+      "DialogUpgradeSuccessTips": "The device has completed the upgrade.\n",
+      "DialogUpgradeFail": "Upgrade Failed",
+      "DialogUpgradeFirst": "A device upgrade has failed. Please continue the upgrade first; otherwise, the device may not work.",
+      "upgradeTips": "Please exit to the homepage and connect in wired mode for the update."
+    },
+    "infoTips": {
+      "DialogUpdating": "Please wait. The settings are being updated.",
+      "DialogOffline": "The wireless device is offline. Please wake up the device or turn on the power first.",
+      "NotSupportDevice": "Please select the correct device type."
+    },
+    "common": {
+      "Cancel": "Cancel",
+      "OK": "OK",
+      "Save": "Save",
+      "DialogShortcutKeyTips": "Please enter a single key.",
+      "DialogExportName": "Please enter the file name.",
+      "Equipment": "Equipment",
+      "Setting": "Setting",
+      "tabsList": [
+        {
+          "name": "Preview",
+          "id": 1
+        },
+        {
+          "name": "Keys",
+          "id": 2
+        },
+        {
+          "name": "Sensor",
+          "id": 3
+        },
+        {
+          "name": "Advanced",
+          "id": 4
+        },
+        {
+          "name": "Light",
+          "id": 5
+        },
+        {
+          "name": "Other",
+          "id": 6
+        }
+      ]
+    }
+  },
+  "keyboard": {
+    "key": {
+      "SelectButton": "Please select a key first.",
+      "FunctionList": [
+        {
+          "option": "Basic Keys",
+          "value": 1
+        },
+        {
+          "option": "Multimedia",
+          "value": 2
+        },
+        {
+          "option": "Macro Use",
+          "value": 3
+        },
+        {
+          "option": "Disable",
+          "value": 4
+        }
+      ],
+      "DisableList": [
+        {
+          "option": "Disable",
+          "value": 0
+        },
+        {
+          "option": "Enable",
+          "value": 2
+        }
+      ],
+      "macroHead": "Macro Name",
+      "action": "Action",
+      "default": "Default: ",
+      "current": "Current: ",
+      "isRestoreDefault": "Do you need to restore the default?",
+      "MacroUse": "Macro Use",
+      "UntilThisReleased": "Cycle until this key is released.",
+      "UntilAnyPressed": "Cycle until any key is pressed.",
+      "UntilThisPressed": "Cycle until this key is pressed again.",
+      "CycleTimes": "Cycle Times",
+      "keyboardKeyfunctions": [
+        {
+          "type": "0x00",
+          "value": "0x00",
+          "label": "Disable"
+        },
+        {
+          "type": "0x03",
+          "children": [
+            {
+              "value": "0x0183",
+              "label": "Media player"
+            },
+            {
+              "value": "0x00CD",
+              "label": "Play/Pause"
+            },
+            {
+              "value": "0x00B5",
+              "label": "Next"
+            },
+            {
+              "value": "0x00B6",
+              "label": "Previous"
+            },
+            {
+              "value": "0x00B7",
+              "label": "Stop Playback"
+            },
+            {
+              "value": "0x00E2",
+              "label": "Mute"
+            },
+            {
+              "value": "0x00E9",
+              "label": "Volume Up"
+            },
+            {
+              "value": "0x00EA",
+              "label": "Volume Down"
+            },
+            {
+              "value": "0x018A",
+              "label": "Email"
+            },
+            {
+              "value": "0x0192",
+              "label": "Calculator"
+            },
+            {
+              "value": "0x0194",
+              "label": "My Computer"
+            },
+            {
+              "value": "0x0223",
+              "label": "Homepage"
+            },
+            {
+              "value": "0x0221",
+              "label": "Search"
+            },
+            {
+              "value": "0x0225",
+              "label": "Previous page"
+            },
+            {
+              "value": "0x0224",
+              "label": "Back page"
+            },
+            {
+              "value": "0x0226",
+              "label": "Stop page"
+            },
+            {
+              "value": "0x0227",
+              "label": "Refresh page"
+            },
+            {
+              "value": "0x022A",
+              "label": "Favorites"
+            },
+            {
+              "value": "0x0070",
+              "label": "Brightness -"
+            },
+            {
+              "value": "0x006F",
+              "label": "Brightness +"
+            }
+          ]
+        },
+        {
+          "type": "0x05",
+          "children": [
+            {
+              "value": "0x0017",
+              "label": "Restore Factory Settings"
+            },
+            {
+              "value": "0x0000",
+              "label": "BT1"
+            },
+            {
+              "value": "0x0001",
+              "label": "BT2"
+            },
+            {
+              "value": "0x0002",
+              "label": "BT3"
+            },
+            {
+              "value": "0x0003",
+              "label": "2.4G"
+            },
+            {
+              "value": "0x0004",
+              "label": "Lighting mode cycle +"
+            },
+            {
+              "value": "0x0005",
+              "label": "Lighting mode+"
+            },
+            {
+              "value": "0x0006",
+              "label": "Lighting mode-"
+            },
+            {
+              "value": "0x0007",
+              "label": "Lighting color cycle"
+            },
+            {
+              "value": "0x0008",
+              "label": "Lighting color+"
+            },
+            {
+              "value": "0x0009",
+              "label": "Lighting color-"
+            },
+            {
+              "value": "0x000A",
+              "label": ""
+            },
+            {
+              "value": "0x000B",
+              "label": "Lighting speed cycle"
+            },
+            {
+              "value": "0x000C",
+              "label": "Lighting  speed+"
+            },
+            {
+              "value": "0x000D",
+              "label": "Lighting  speed-"
+            },
+            {
+              "value": "0x000E",
+              "label": "Lighting brightness cycle"
+            },
+            {
+              "value": "0x000F",
+              "label": "Lighting brightness+"
+            },
+            {
+              "value": "0x0010",
+              "label": "Lighting brightness-"
+            },
+            {
+              "value": "0x0011",
+              "label": "Check Battery Level"
+            },
+            {
+              "value": "0x0012",
+              "label": "Lighting switch"
+            },
+            {
+              "value": "0x0013",
+              "label": "FN Lock"
+            },
+            {
+              "value": "0x0014",
+              "label": "BLE"
+            },
+            {
+              "value": "0x0015",
+              "label": "Wired"
+            },
+            {
+              "value": "0x0016",
+              "label": "Clear BLE records"
+            },
+            {
+              "value": "0x0017",
+              "label": "Restore Initial Settings"
+            },
+            {
+              "value": "0x0018",
+              "label": "windows"
+            },
+            {
+              "value": "0x0019",
+              "label": "mac"
+            },
+            {
+              "value": "0x001A",
+              "label": "android"
+            },
+            {
+              "value": "0x001B",
+              "label": "iOS"
+            },
+            {
+              "value": "0x001C",
+              "label": "Disable ALT+TAB Key"
+            },
+            {
+              "value": "0x001D",
+              "label": "Disable ALT+FN Key"
+            },
+            {
+              "value": "0x001E",
+              "label": "Disable SHIFT+TAB Key"
+            },
+            {
+              "value": "0x001F",
+              "label": "Disable WIN Key"
+            },
+            {
+              "value": "0x0020",
+              "label": "Other static LED"
+            },
+            {
+              "value": "0x0021",
+              "label": "Disable WIN+APP Key"
+            },
+            {
+              "value": "0x0022",
+              "label": "Full Keyboard Lock"
+            },
+            {
+              "value": "0x0023",
+              "label": "WCopilot(Only Win System)"
+            },
+            {
+              "value": "0x0024",
+              "label": "Lighting strip switch"
+            },
+            {
+              "value": "0x0025",
+              "label": "Lighting strip mode cycle"
+            },
+            {
+              "value": "0x0026",
+              "label": "Lighting strip mode+"
+            },
+            {
+              "value": "0x0027",
+              "label": "Lighting strip mode-"
+            },
+            {
+              "value": "0x0028",
+              "label": "Lighting strip brightness cycle"
+            },
+            {
+              "value": "0x0029",
+              "label": "Lighting strip brightness+"
+            },
+            {
+              "value": "0x002A",
+              "label": "Lighting strip brightness-"
+            },
+            {
+              "value": "0x002B",
+              "label": "Lighting strip speed cycle"
+            },
+            {
+              "value": "0x002C",
+              "label": "Lighting strip speed+"
+            },
+            {
+              "value": "0x002D",
+              "label": "Lighting strip speed-"
+            },
+            {
+              "value": "0x002E",
+              "label": "Lighting strip color cycle"
+            },
+            {
+              "value": "0x002F",
+              "label": "Lighting strip color+"
+            },
+            {
+              "value": "0x0030",
+              "label": "Lighting strip color-"
+            },
+            {
+              "value": "0x0031",
+              "label": "Lighting mode cycle-"
+            }
+          ]
+        },
+        {
+          "type": "0x06",
+          "children": [
+            {
+              "value": "0x01",
+              "label": "FN"
+            },
+            {
+              "value": "0x02",
+              "label": "MacFn"
+            },
+            {
+              "value": "0x03",
+              "label": "FN2"
+            }
+          ]
+        },
+        {
+          "type": "0x09",
+          "children": [
+            {
+              "value": "0x0001",
+              "label": "Sequence Key 1"
+            },
+            {
+              "value": "0x0002",
+              "label": "Sequence Key 2"
+            },
+            {
+              "value": "0x0003",
+              "label": "Sequence Key 3"
+            },
+            {
+              "value": "0x0004",
+              "label": "Sequence Key 4"
+            },
+            {
+              "value": "0x0005",
+              "label": "Sequence Key 5"
+            },
+            {
+              "value": "0x0006",
+              "label": "Sequence Key 6"
+            },
+            {
+              "value": "0x0007",
+              "label": "Sequence Key 7"
+            },
+            {
+              "value": "0x0008",
+              "label": "Sequence Key 8"
+            },
+            {
+              "value": "0x0009",
+              "label": "Sequence Key 9"
+            },
+            {
+              "value": "0x000A",
+              "label": "Sequence Key 10"
+            },
+            {
+              "value": "0x000B",
+              "label": "Sequence Key 11"
+            },
+            {
+              "value": "0x000C",
+              "label": "Sequence Key 12"
+            },
+            {
+              "value": "0x000D",
+              "label": "Sequence Key 13"
+            },
+            {
+              "value": "0x000E",
+              "label": "Sequence Key 14"
+            },
+            {
+              "value": "0x000F",
+              "label": "Sequence Key 15"
+            },
+            {
+              "value": "0x0010",
+              "label": "Sequence Key 16"
+            }
+          ]
+        },
+        {
+          "type": "0x0A",
+          "children": [
+            {
+              "value": "0x0001",
+              "label": "Left Click"
+            },
+            {
+              "value": "0x0002",
+              "label": "Right Click"
+            },
+            {
+              "value": "0x0004",
+              "label": "Wheel Click"
+            },
+            {
+              "value": "0x0010",
+              "label": "Forward"
+            },
+            {
+              "value": "0x0008",
+              "label": "Back"
+            }
+          ]
+        }
+      ]
+    },
+    "light": {
+      "Brightness": "Brightness",
+      "Speed": "Speed",
+      "colorMode": "Multi - Color Mode",
+      "modeList": [
+        {
+          "option": "Light Mode",
+          "value": 0
+        },
+        {
+          "option": "Music Rhythm",
+          "value": 1
+        }
+      ],
+      "CustomColor": "Custom Color",
+      "Preview": "Preview",
+      "Preset": "Preset",
+      "lightList":[
+        {
+          "option": "Turn Off Lights",
+          "value": "off"
+        },
+        {
+          "option": "Continuous Flow",
+          "value": 0
+        },
+        {
+          "option": "Waterfall",
+          "value": 1
+        },
+        {
+          "option": "Flowers in Four Seasons",
+          "value": 2
+        },
+        {
+          "option": "Colorful Changes",
+          "value": 3
+        },
+        {
+          "option": "Treading Snow Without a Trace",
+          "value": 4
+        },
+        {
+          "option": "Breathing",
+          "value": 5
+        },
+        {
+          "option": "Sine Wave",
+          "value": 6
+        },
+        {
+          "option": "Trigger at a Touch",
+          "value": 7
+        },
+        {
+          "option": "Ripples",
+          "value": 8
+        },
+        {
+          "option": "Snake Game",
+          "value": 9
+        },
+        {
+          "option": "Constant Light",
+          "value": 10
+        }
+      ]
+    },
+    "macro": {
+      "MacroList": "Macro List",
+      "KeyList": "Key List",
+      "StartRecord": "Start Recording",
+      "StopRecord": "Stop Recording",
+      "DialogSaveMacroFirst": "Please save the macro first.",
+      "DialogStopRecordFirst": "Please stop macro recording first.",
+      "DialogMaxMacroKey": "The number of macro keys has reached the upper limit.",
+      "AutoDelay": "Auto - Insert Delay",
+      "DefaultDelay": "Default Delay",
+      "InsertEvent": "Insert Event",
+      "DialogSelectMacroFirst": "Please select a macro first.",
+      "InsertEventOptions": [
+        {
+          "command": 0,
+          "option": "Key Press"
+        },
+        {
+          "command": 1,
+          "option": "Key Release"
+        },
+        {
+          "command": 2,
+          "value": "0x040001",
+          "option": "Left Click"
+        },
+        {
+          "command": 3,
+          "value": "0x040002",
+          "option": "Right Click"
+        },
+        {
+          "command": 4,
+          "value": "0x040004",
+          "option": "Wheel Click"
+        },
+        {
+          "command": 5,
+          "value": "0x040010",
+          "option": "Forward"
+        },
+        {
+          "command": 6,
+          "value": "0x040008",
+          "option": "Backward"
+        }
+      ],
+      "transcribe": "Record"
+    },
+    "Settings": {
+      "Language": "Language",
+      "DeviceInfo": "Device Information",
+      "LightOffTimeOptions": [
+        {
+          "value": 1,
+          "option": "10sec"
+        },
+        {
+          "value": 3,
+          "option": "30sec"
+        },
+        {
+          "value": 6,
+          "option": "1min"
+        },
+        {
+          "value": 12,
+          "option": "2min"
+        },
+        {
+          "value": 18,
+          "option": "3min"
+        },
+        {
+          "value": 30,
+          "option": "5min"
+        },
+        {
+          "value": 60,
+          "option": "10min"
+        },
+        {
+          "value": 90,
+          "option": "15min"
+        }
+      ],
+      "ReportRates": [
+        {
+          "value": 8,
+          "rate": 125,
+          "option": "125Hz"
+        },
+        {
+          "value": 4,
+          "rate": 250,
+          "option": "250Hz"
+        },
+        {
+          "value": 2,
+          "rate": 500,
+          "option": "500Hz"
+        },
+        {
+          "value": 1,
+          "rate": 1000,
+          "option": "1000Hz"
+        },
+        {
+          "value": 16,
+          "rate": 2000,
+          "option": "2000Hz"
+        },
+        {
+          "value": 32,
+          "rate": 4000,
+          "option": "4000Hz"
+        },
+        {
+          "value": 64,
+          "rate": 8000,
+          "option": "8000Hz"
+        }
+      ],
+      "rate": "Polling Rate",
+      "SleepTime": "Sleep Time",
+      "RestoreDefault": "Restore Default",
+      "RestoreDefaultTips": "Restore Settings",
+      "isRestoreDefault": "Do you need to restore the default?"
+    },
+    "update": {
+      "Upgrade": "Firmware Update",
+      "newTips": "This is the latest version.",
+      "keyboardFirmwareVersion": "Receiver Firmware Version",
+      "FirmwareVersion": "Keyboard Firmware Version",
+      "UpgradeTips": "A new firmware has been found. Please go to the settings interface to update or click this message to go to the interface!",
+      "DialogUpgradeRead": "I have read",
+      "DialogUpgradeStart": "Start Upgrade",
+      "DialogUpgradeSuccess": "Upgrade Successful",
+      "DialogUpgradeSuccessTips": "The device has completed the upgrade.\n",
+      "DialogUpgradeFail": "Upgrade Failed",
+      "DialogUpgradeFirst": "A device upgrade has failed. Please continue the upgrade first; otherwise, the device may not work.",
+      "upgradeTips": "Please exit to the homepage and connect in wired mode for the update.\n(Note: You must unplug the receiver first before upgrading!)",
+      "DialogUpgradeTips": "Friendly Reminder: \n1. During the upgrade process, do not remove the device or refresh the web page, otherwise the upgrade will fail and the device will not work properly.",
+      "DialogUpgradeOperation": "Please follow these steps to perform the firmware upgrade:\n1. During the upgrade process, please unplug the receiver first.\n2. Click \"Start Upgrade\", and a pop - up window will appear in the upper - left corner of the browser.\n3. Select <span style='color:red;font-weight:bold'>\"Unknown Device (3554:F808)\"</span> and click \"Connect\".\n4. Start entering the upgrade interface.",
+      "DialogUpgradeUpgrading": "The device is being upgraded.\nNote: Do not plug or unplug the device during the upgrade process to avoid upgrade failure."
+    },
+    "pair": {
+      "Pair": "Pair",
+      "PairTool": "Pair Tool",
+      "DialogPairTips": "Please operate the keyboard to enter pairing mode (switch to wireless mode first, press and hold the Fn+4 key combination for 3 seconds until the signal light blue flashes slowly), and click \"start pairing\" near the receiver or press the space bar on the keyboard."
+    },
+    "infoTips": {
+      "DialogOffline": "The wireless device is offline. Please wake up the device or turn on the power first.",
+      "DialogUpdating": "Please wait. The settings are being updated.",
+      "DialogConfigError": "The imported configuration is incorrect.",
+      "DialogEConfigMismatch": "The imported configuration does not match this device."
+    },
+    "common": {
+      "Cancel": "Cancel",
+      "OK": "OK",
+      "Save": "Save",
+      "keyboardTabList": [
+        {
+          "option": "Keys",
+          "value": 1
+        },
+        {
+          "option": "RGB",
+          "value": 2
+        },
+        {
+          "option": "Macro",
+          "value": 3
+        },
+        {
+          "option": "Settings",
+          "value": 4
+        }
+      ],
+      "DialogImporting": "The configuration is being switched. Please wait.",
+      "DialogShortcutKeyTips": "Please enter a single key.",
+      "NewConfiguration": "New Configuration File",
+      "sameTips": "There is already a configuration item with the same name!",
+      "seleConfigTips": "Do you need to switch the configuration?",
+      "deleteConfigTips": "Do you want to delete the current configuration?",
+      "DialogExportName": "Please enter the file name."
+    }
+  }
+}

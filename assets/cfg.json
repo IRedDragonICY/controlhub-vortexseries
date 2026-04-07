@@ -1,0 +1,304 @@
+{
+  "title": "IGNIX Xtreme Software",
+  "web": "https://vortexseries.net/",
+  "version": "2.1.0",
+  "vid": ["0x3554"],
+  "pid": {
+    "mouse": {
+      "wireless": ["0xF517"],
+      "wired": ["0xF515"]
+    },
+    "keyboard": {
+      "wireless": ["0xF809"],
+      "wired": ["0xF50A", "0x024F"]
+    }
+  },
+  "showBatteryValue": true,
+  "language": ["en"],
+  "debug": {
+    "log": true,
+    "batteryPolling": true
+  },
+  "demo": false,
+  "test": false,
+  "update": false,
+  "mouse": [
+    {
+      "cid": 124,
+      "cfg": [
+        {
+          "mid": 6,
+          "sensor": "3950",
+          "maxDpi": 42000,
+          "mouse": "NRF52833",
+          "dongle1": "CX52650N",
+          "dongle2": "CX52650N",
+          "dongle4": "CH32V305",
+          "driverOnline": false,
+          "debounce": 0,
+          "tipsDebounce": 8,
+          "maxDebounce": 15,
+          "keys": [
+            {
+              "loc": [41, 21],
+              "line": "0,0 -260,0",
+              "points": [-260, 0],
+              "text": [-290, -10],
+              "index": 0,
+              "value": ["1", "0x0100"]
+            },
+            {
+              "loc": [59, 21],
+              "line": "0,0 260,0",
+              "points": [260, 0],
+              "text": [260, -10],
+              "index": 1,
+              "value": ["1", "0x0200"]
+            },
+            {
+              "loc": [50, 21],
+              "line": "0,0 0,-150",
+              "points": [0, -150],
+              "text": [-16, -160],
+              "index": 2,
+              "value": ["1", "0x0400"]
+            },
+            {
+              "loc": [36, 38],
+              "line": "0,0 -150,0",
+              "points": [-150, 0],
+              "text": [-170, -10],
+              "index": 4,
+              "value": ["1", "0x1000"]
+            },
+            {
+              "loc": [36, 51],
+              "line": "0,0 -170,0",
+              "points": [-170, 0],
+              "text": [-190, -10],
+              "index": 3,
+              "value": ["1", "0x0800"]
+            },
+            {
+              "loc": [50, 39],
+              "line": "0,0 260,0",
+              "points": [260, 0],
+              "text": [260, -10],
+              "index": 5,
+              "value": ["2", "0x0100"]
+            }
+          ],
+          "currentDpi": 1,
+          "dpis": [
+            {
+              "value": 1200,
+              "color": "rgb(255,0,0)"
+            },
+            {
+              "value": 2400,
+              "color": "rgb(0,255,0)"
+            },
+            {
+              "value": 3200,
+              "color": "rgb(0,0,255)"
+            },
+            {
+              "value": 5600,
+              "color": "rgb(255,255,0)"
+            },
+            {
+              "value": 8000,
+              "color": "rgb(0,255,255)"
+            },
+            {
+              "value": 42000,
+              "color": "rgb(255,0,255)"
+            }
+          ],
+          "reportRate": 1000,
+          "sensorMode": 0,
+          "lod": 1,
+          "performanceState": false,
+          "performance": 6,
+          "ripple": false,
+          "angle": false,
+          "motionSync": true,
+          "supportAngleTune": true,
+          "receiverFunShow": false,
+          "receiverLightShow": false,
+          "receiverStatusShow": true,
+          "FpsScanShow": true,
+          "dpiSensitivityShow": false,
+          "sleepTime": 6,
+          "dpiEffect": {
+            "mode": 0,
+            "brightness": 3,
+            "speed": 5,
+            "show": true
+          },
+          "lightEffect": {
+            "mode": 1,
+            "brightness": 3,
+            "speed": 8,
+            "movingOffState": false,
+            "show": false
+          },
+          "dongle4KRGB": {
+            "mode": 2,
+            "color1": "rgb(255,0,0)",
+            "color2": "rgb(255,0,0)",
+            "color3": "rgb(255,0,0)"
+          },
+          "dongleRGBBar": {
+            "mode": 0,
+            "color": "rgb(255,0,0)",
+            "speed": 3,
+            "brightness": 3,
+            "time": 1
+          },
+          "dongle3LEDRGB":{
+            "mode": [0,1,2]
+          },
+          "longDistance": false,
+          "upgrade": {
+            "dongle": "v2.02",
+            "device": "v3.01",
+            "link": "/download/"
+          }
+        },
+        {
+          "mid": [7,8,9],
+          "sensor": "3950",
+          "maxDpi": 42000,
+          "mouse": "NRF52833",
+          "dongle1": "CX52650N",
+          "dongle2": "CX52650N",
+          "dongle4": "CH32V305",
+          "driverOnline": false,
+          "debounce": 8,
+          "tipsDebounce": 8,
+          "maxDebounce": 15,
+          "keys": [
+            {
+              "loc": [41, 21],
+              "line": "0,0 -260,0",
+              "points": [-260, 0],
+              "text": [-290, -10],
+              "index": 0,
+              "value": ["1", "0x0100"]
+            },
+            {
+              "loc": [59, 21],
+              "line": "0,0 260,0",
+              "points": [260, 0],
+              "text": [260, -10],
+              "index": 1,
+              "value": ["1", "0x0200"]
+            },
+            {
+              "loc": [50, 21],
+              "line": "0,0 0,-150",
+              "points": [0, -150],
+              "text": [-16, -160],
+              "index": 2,
+              "value": ["1", "0x0400"]
+            },
+            {
+              "loc": [36, 38],
+              "line": "0,0 -150,0",
+              "points": [-150, 0],
+              "text": [-170, -10],
+              "index": 4,
+              "value": ["1", "0x1000"]
+            },
+            {
+              "loc": [36, 51],
+              "line": "0,0 -170,0",
+              "points": [-170, 0],
+              "text": [-190, -10],
+              "index": 3,
+              "value": ["1", "0x0800"]
+            }
+          ],
+          "currentDpi": 1,
+          "dpis": [
+            {
+              "value": 1200,
+              "color": "rgb(255,0,0)"
+            },
+            {
+              "value": 2400,
+              "color": "rgb(0,255,0)"
+            },
+            {
+              "value": 3200,
+              "color": "rgb(0,0,255)"
+            },
+            {
+              "value": 5600,
+              "color": "rgb(255,255,0)"
+            },
+            {
+              "value": 8000,
+              "color": "rgb(0,255,255)"
+            },
+            {
+              "value": 42000,
+              "color": "rgb(255,0,255)"
+            }
+          ],
+          "reportRate": 1000,
+          "sensorMode": 0,
+          "lod": 1,
+          "performanceState": false,
+          "performance": 6,
+          "ripple": false,
+          "angle": false,
+          "motionSync": true,
+          "supportAngleTune": true,
+          "receiverFunShow": false,
+          "receiverLightShow": false,
+          "receiverStatusShow": true,
+          "FpsScanShow": true,
+          "dpiSensitivityShow": false,
+          "sleepTime": 6,
+          "dpiEffect": {
+            "mode": 0,
+            "brightness": 3,
+            "speed": 5,
+            "show": true
+          },
+          "lightEffect": {
+            "mode": 1,
+            "brightness": 3,
+            "speed": 8,
+            "movingOffState": false,
+            "show": false
+          },
+          "dongle4KRGB": {
+            "mode": 2,
+            "color1": "rgb(255,0,0)",
+            "color2": "rgb(255,0,0)",
+            "color3": "rgb(255,0,0)"
+          },
+          "dongleRGBBar": {
+            "mode": 0,
+            "color": "rgb(255,0,0)",
+            "speed": 3,
+            "brightness": 3,
+            "time": 1
+          },
+          "dongle3LEDRGB":{
+            "mode": [0,1,2]
+          },
+          "longDistance": false,
+          "upgrade": {
+            "dongle": "v2.02",
+            "device": "v3.01",
+            "link": "/download/"
+          }
+        }
+      ]
+    }
+  ]
+}

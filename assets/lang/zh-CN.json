@@ -1,0 +1,1370 @@
+{
+  "Language": "简体中文",
+  "mouse": {
+    "home": {
+      "Welcome": "欢迎使用Control Hub Web",
+      "SelectDevice": "在这里您可以设置您的装备，包括按键/传感器/灯光/宏及其它配置",
+      "SupportSystem": "适配 Windows，macOS，Linux等主流操作系统",
+      "SupportBrowser": "支持Google Chrome，Microsoft Edge，Opera等浏览器访问",
+      "Connect": "连接设备 +",
+      "OperationTips": "操作提示：点<连接设备+> →选中USB设备 →点<连接> →进入配置界面",
+      "PairButtonTips": "新接收器配对",
+      "Version": "版本:",
+      "PairTips": "插入要配对的接收器 →敲击键盘空格键 →在弹窗中选中要配对的接收器 →连接 →开始配对"
+    },
+    "key": {
+      "KeyOptions": [
+        {
+          "value": "1",
+          "label": "按键",
+          "children": [
+            {
+              "value": "0x0100",
+              "label": "左键"
+            },
+            {
+              "value": "0x0200",
+              "label": "右键"
+            },
+            {
+              "value": "0x0400",
+              "label": "中键"
+            },
+            {
+              "value": "0x0800",
+              "label": "后退键"
+            },
+            {
+              "value": "0x1000",
+              "label": "前进键"
+            }
+          ]
+        },
+        {
+          "value": "7",
+          "label": "切换回报率"
+        },
+        {
+          "value": "4",
+          "label": "火力键"
+        },
+        {
+          "value": "5",
+          "label": "组合键"
+        },
+        {
+          "value": "0",
+          "label": "禁用"
+        },
+        {
+          "value": "3",
+          "label": "滚轮左/右摇摆",
+          "children": [
+            {
+              "value": "0x0100",
+              "label": "滚轮左摆"
+            },
+            {
+              "value": "0x0200",
+              "label": "滚轮右摆"
+            }
+          ]
+        },
+        {
+          "value": "B",
+          "label": "滚轮上/下滚动",
+          "children": [
+            {
+              "value": "0x0100",
+              "label": "滚轮上滚"
+            },
+            {
+              "value": "0x0200",
+              "label": "滚轮下滚"
+            }
+          ]
+        },
+        {
+          "value": "2",
+          "label": "DPI切换",
+          "children": [
+            {
+              "value": "0x0100",
+              "label": "DPI循环"
+            },
+            {
+              "value": "0x0200",
+              "label": "DPI+"
+            },
+            {
+              "value": "0x0300",
+              "label": "DPI-"
+            }
+          ]
+        },
+        {
+          "value": "1005",
+          "label": "多媒体功能",
+          "children": [
+            {
+              "value": "0x0183",
+              "label": "播放器"
+            },
+            {
+              "value": "0x00CD",
+              "label": "播放/暂停"
+            },
+            {
+              "value": "0x00B5",
+              "label": "下一曲"
+            },
+            {
+              "value": "0x00B6",
+              "label": "上一曲"
+            },
+            {
+              "value": "0x00B7",
+              "label": "停止播放"
+            },
+            {
+              "value": "0x00E2",
+              "label": "静音"
+            },
+            {
+              "value": "0x00E9",
+              "label": "音量加"
+            },
+            {
+              "value": "0x00EA",
+              "label": "音量减"
+            },
+            {
+              "value": "0x018A",
+              "label": "邮件"
+            },
+            {
+              "value": "0x0192",
+              "label": "计算器"
+            },
+            {
+              "value": "0x0194",
+              "label": "我的电脑"
+            },
+            {
+              "value": "0x0223",
+              "label": "主页"
+            },
+            {
+              "value": "0x0221",
+              "label": "搜索"
+            },
+            {
+              "value": "0x0225",
+              "label": "网页前进"
+            },
+            {
+              "value": "0x0224",
+              "label": "网页后退"
+            },
+            {
+              "value": "0x0226",
+              "label": "停止网页"
+            },
+            {
+              "value": "0x0227",
+              "label": "刷新"
+            },
+            {
+              "value": "0x022A",
+              "label": "收藏夹"
+            }
+          ]
+        },
+        {
+          "value": "6",
+          "label": "宏",
+          "children": []
+        }
+      ],
+      "DialogKeepLeftKey": "左键必须保留",
+      "MacroEmpty": "暂无宏",
+      "ProfileOptions": [
+        {
+          "value": 0,
+          "option": "配置1"
+        },
+        {
+          "value": 1,
+          "option": "配置2"
+        },
+        {
+          "value": 2,
+          "option": "配置3"
+        },
+        {
+          "value": 3,
+          "option": "配置4"
+        }
+      ],
+      "DialogDeviceUnsupport": "暂不支持该设备",
+      "DialogEConfigMismatch": "导入的配置和该设备不匹配",
+      "DialogConfigError": "导入的配置有误",
+      "Import": "导入配置",
+      "Export": "导出配置",
+      "DialogFireKeyTimes": "次数（0-3）",
+      "DialogFireKeyInterval": "间隔（10-255）",
+      "DialogFireKeyTips": "次数设置为0时，按下按键一直发送，松开按键后结束发送",
+      "FirekeyTips": "根据设置的间隔和次数，连续点击左键",
+      "DialogDebounceTips": "警示：调低延迟时间有可能出现按键双击，如果出现按键双击，请调大延迟时间",
+      "DebounceTime": "按键响应时间",
+      "configName": "配置",
+      "System": "系统",
+      "Special": "特殊",
+      "Macro": "宏"
+    },
+    "sensor": {
+      "DPISetting": "DPI设置",
+      "dpiLevel": "档位",
+      "ReportRate": "回报率",
+      "ReportRates": [
+        {
+          "value": 8,
+          "rate": 125,
+          "option": "125Hz"
+        },
+        {
+          "value": 4,
+          "rate": 250,
+          "option": "250Hz"
+        },
+        {
+          "value": 2,
+          "rate": 500,
+          "option": "500Hz"
+        },
+        {
+          "value": 1,
+          "rate": 1000,
+          "option": "1000Hz"
+        },
+        {
+          "value": 16,
+          "rate": 2000,
+          "option": "2000Hz"
+        },
+        {
+          "value": 32,
+          "rate": 4000,
+          "option": "4000Hz"
+        },
+        {
+          "value": 64,
+          "rate": 8000,
+          "option": "8000Hz"
+        }
+      ],
+      "SensorMode": "模式选择",
+      "SensorModeTips": " LP: 普通模式，HP: 高性能模式，Corded: 超性能模式，在有线和无线大于1K回报率情况下，自动进入Corded模式",
+      "SensorModeOptions": [
+        {
+          "value": 0,
+          "option": "LP"
+        },
+        {
+          "value": 1,
+          "option": "HP"
+        },
+        {
+          "value": 256,
+          "option": "Corded"
+        }
+      ],
+      "LOD": "LOD",
+      "LODTips": "静默高度",
+      "LODOptions": [
+        {
+          "value": 3,
+          "option": "0.7mm"
+        },
+        {
+          "value": 1,
+          "option": "1mm"
+        },
+        {
+          "value": 2,
+          "option": "2mm"
+        }
+      ],
+      "SensorSetting": "Sensor设置",
+      "Performance": "火力全开",
+      "PerformanceTips": "传感器LED灯高亮，传感器处于最高性能的工作模式",
+      "PerformanceOptions": [
+        {
+          "value": 1,
+          "option": "10秒"
+        },
+        {
+          "value": 3,
+          "option": "30秒"
+        },
+        {
+          "value": 6,
+          "option": "1分钟"
+        },
+        {
+          "value": 12,
+          "option": "2分钟"
+        },
+        {
+          "value": 18,
+          "option": "3分钟"
+        },
+        {
+          "value": 30,
+          "option": "5分钟"
+        },
+        {
+          "value": 60,
+          "option": "10分钟"
+        },
+        {
+          "value": 90,
+          "option": "15分钟"
+        }
+      ],
+      "Ripple": "波纹控制",
+      "RippleTips": "修正波浪形抖动",
+      "Angle": "直线修正",
+      "AngleTips": "修正直线轨迹",
+      "MotionSync": "Motion sync",
+      "MotionSyncTips": "圆滑轨迹修正算法"
+    },
+    "macro": {
+      "Macro": "宏",
+      "MacroList": "宏列表",
+      "NewMacro": "新建宏",
+      "Modify": "修改",
+      "Delete": "删除",
+      "KeyList": "按键列表",
+      "StartRecord": "开始录制",
+      "StopRecord": "停止录制",
+      "AutoDelay": "自动插入延时",
+      "DefaultDelay": "默认延时",
+      "UntilThisReleased": "循环直到此按键松开",
+      "UntilAnyPressed": "循环直到任意键按下",
+      "UntilThisPressed": "循环直到此按键再次按下",
+      "CycleTimes": "循环次数",
+      "InsertEvent": "插入事件",
+      "InsertEventOptions": [
+        {
+          "command": 0,
+          "option": "按键按下"
+        },
+        {
+          "command": 1,
+          "option": "按键释放"
+        },
+        {
+          "command": 2,
+          "value": "0x040001",
+          "option": "左键"
+        },
+        {
+          "command": 3,
+          "value": "0x040002",
+          "option": "右键"
+        },
+        {
+          "command": 4,
+          "value": "0x040004",
+          "option": "中键"
+        },
+        {
+          "command": 5,
+          "value": "0x040010",
+          "option": "前进键"
+        },
+        {
+          "command": 6,
+          "value": "0x040008",
+          "option": "后退键"
+        }
+      ],
+      "DialogSaveMacroFirst": "请先保存宏",
+      "DialogStopRecordFirst": "请先停止宏录制",
+      "DialogSameMacroName": "已经有一个同名的宏",
+      "DialogSelectMacroFirst": "请先选择一个宏",
+      "DialogMaxMacroKey": "宏按键个数已达上限",
+      "DialogDeleteMacro": "确定删除 ？",
+      "DialogInputMacroName": "请输入宏的名称",
+      "macroHead": "宏名称",
+      "executeType": "执行方式",
+      "Keystroke": "按键",
+      "Delay": "延时(ms)"
+    },
+    "light": {
+      "DPIEffect": "鼠标DPI灯效",
+      "DPIEffectOptions": [
+        {
+          "value": 0,
+          "option": "关闭"
+        },
+        {
+          "value": 1,
+          "option": "常亮"
+        },
+        {
+          "value": 2,
+          "option": "呼吸"
+        }
+      ],
+      "Brightness": "亮度",
+      "Speed": "速度",
+      "LightMode": "鼠标装饰灯灯效",
+      "LightModeOptions": [
+        {
+          "value": 0,
+          "option": "关闭"
+        },
+        {
+          "value": 1,
+          "option": "彩色流动"
+        },
+        {
+          "value": 2,
+          "option": "单色呼吸"
+        },
+        {
+          "value": 3,
+          "option": "单色常亮"
+        },
+        {
+          "value": 4,
+          "option": "霓虹"
+        },
+        {
+          "value": 5,
+          "option": "混彩呼吸"
+        },
+        {
+          "value": 6,
+          "option": "炫彩常亮"
+        }
+      ],
+      "MovingOffLight": "移动时关闭装饰灯",
+      "LightOffTime": "放停后关闭装饰灯时间",
+      "LightOffTimeOptions": [
+        {
+          "value": 1,
+          "option": "10秒"
+        },
+        {
+          "value": 3,
+          "option": "30秒"
+        },
+        {
+          "value": 6,
+          "option": "1分钟"
+        },
+        {
+          "value": 12,
+          "option": "2分钟"
+        },
+        {
+          "value": 18,
+          "option": "3分钟"
+        },
+        {
+          "value": 30,
+          "option": "5分钟"
+        },
+        {
+          "value": 60,
+          "option": "10分钟"
+        },
+        {
+          "value": 90,
+          "option": "15分钟"
+        }
+      ],
+      "CustomColor": "自定义颜色",
+      "Preview": "预览",
+      "Preset": "预设",
+      "receiverList": [
+        {
+          "value": 0,
+          "option": "始终关闭"
+        },
+        {
+          "value": 1,
+          "option": "无线连接质量"
+        },
+        {
+          "value": 2,
+          "option": "鼠标电池电量"
+        },
+        {
+          "value": 3,
+          "option": "回报率"
+        }
+      ],
+      "StatusDescriptionList": [
+        {
+          "option": "良好",
+          "value": "#42e81b"
+        },
+        {
+          "option": "正常",
+          "value": "#f5b020"
+        },
+        {
+          "option": "差",
+          "value": "#f52c17"
+        }
+      ],
+      "receiver": "接收器LED指示状态",
+      "connectionStatus": "无线连接质量",
+      "batteryHead": "鼠标电池电量",
+      "default": "默认",
+      "PreviewLightsTips": "指示灯状态预览图",
+      "rate": "回报率",
+      "receiverLight": "接收器装饰灯",
+      "receiverStatusList": [
+        {
+          "value": 1,
+          "option": "回报率：",
+          "info": "红色125Hz，蓝色250Hz，黄色500Hz，橙色1000Hz，紫色2000Hz，绿色4000Hz，青色8000Hz"
+        },
+        {
+          "value": 2,
+          "option": "电池电量：",
+          "info": "绿色≥75%，橙色<75%，红色≤15%"
+        },
+        {
+          "value": 3,
+          "option": "仅电池警告：",
+          "info": "仅在鼠标低电量时红色闪烁"
+        }
+      ]
+    },
+    "AdvancedSettings": {
+      "SleepTime": "鼠标休眠时间",
+      "SleepTimeTips": "鼠标放停超过设定休眠时间后，进入休眠模式且所有灯光熄灭",
+      "AngularMode": "鼠标角度模式",
+      "AngularModeTips": "鼠标倾斜一定角度移动，光标仍然走直线",
+      "scanningTitle": "20K FPS扫描帧率",
+      "scanningTips": "传感器扫描帧率达20000帧每秒，高帧率让鼠标定位更精准，但耗电量也会更高",
+      "dpiSensitivityTitle": "DPI动态灵敏度",
+      "dpiSensitivityTips": "在有精准控制光标的需求时，鼠标通常设置为较低的DPI，而此时快速移动鼠标，\n DPI会自动加大，提高光标移动速度，小幅度移动鼠标，光标都能快速到达指定位置，\n同时预设3种曲线配置文件-可直接选用，及1组自定义配置文件-玩家按自己的游戏风格创建",
+      "dpiModeTitle": "选择模式",
+      "dpiModeTipsX": "输入速度（计数/毫秒）",
+      "dpiModeTipsY": "输出与输入比率",
+      "dpiModeOptions": [
+        {
+          "value": 1,
+          "option": "经典"
+        },
+        {
+          "value": 2,
+          "option": "自然"
+        },
+        {
+          "value": 3,
+          "option": "跳跃"
+        },
+        {
+          "value": 0,
+          "option": "自定义"
+        }
+      ],
+      "LongDistance": "远距离模式",
+      "LongDistanceTips": "开启此模式后，使用距离更远，抗干扰能力更强，但耗电量也会更高"
+    },
+    "Settings": {
+      "Language": "语言",
+      "DeviceInfo": "设备信息",
+      "DongleVersion": "接收器版本: ",
+      "MouseVersion": "鼠标版本: ",
+      "Restore": "恢复出厂设置",
+      "RestoreTitle": "恢复设置",
+      "DialogRestore": "确定恢复出厂设置吗 ？",
+      "DialogRestoring": "设备正在恢复出厂设置，请稍等",
+      "Theme": "主题色",
+      "LightTheme": "亮色",
+      "DarkTheme": "暗色"
+    },
+    "pair": {
+      "Pair": "配对",
+      "PairTool": "配对工具",
+      "StartPair": "开始配对",
+      "Pairing": "正在配对",
+      "PairSuccess": "配对成功",
+      "PairFail": "配对失败",
+      "DialogPairTips": "请先让鼠标进入配对状态 (同时按住左中右键3秒，直至配对指示灯快闪)，并靠近接收器 ，然后点击<开始配对>或按键盘的空格键"
+    },
+    "update": {
+      "Upgrade": "固件更新",
+      "UpgradeTips": "发现新固件，请及时更新 ！",
+      "DialogUpgradeTips": "温馨提示: \n1.在升级过程中，请勿移除设备或刷新网页 \n2.固件升级完成后，需要鼠标和接收器重新配对 \n3.鼠标需要在有线模式下完成升级。",
+      "DialogUpgradeOperation": "请按以下步骤，进行固件升级:\n1.按键盘回车键 (Enter)，浏览器左上角出现弹框 \n2.按键盘“TAB”，“方向键↑↓”，选择正确设备 \n3.选中设备后，按下回车键 (Enter) 开始固件升级",
+      "DialogUpgradeUpgrading": "设备正在进行固件升级\n请注意：升级过程中，请勿拔出设备，以免造成升级失败",
+      "DialogUpgradeRead": "我已阅读",
+      "DialogUpgradeStart": "开始升级",
+      "DialogUpgradeSuccess": "升级成功",
+      "DialogUpgradeSuccessTips": "设备完成升级\n",
+      "DialogUpgradeFail": "升级失败",
+      "DialogUpgradeFirst": "有设备升级失败，请再继续升级，否则设备可能无法使用",
+      "upgradeTips": "请退出，回到主页，连接有线模式进行更新"
+    },
+    "infoTips": {
+      "DialogUpdating": "请稍等，正在同步设置",
+      "DialogOffline": "无线设备处于离线状态，请先唤醒设备或打开电源",
+      "NotSupportDevice": "请选择正确的设备类型"
+    },
+    "common": {
+      "Cancel": "取消",
+      "OK": "确定",
+      "Save": "保存",
+      "DialogShortcutKeyTips": "请输入单键",
+      "DialogExportName": "请输入文件名称",
+      "Equipment": "设备",
+      "Setting": "设置",
+      "tabsList": [
+        {
+          "name": "预览",
+          "id": 1
+        },
+        {
+          "name": "按键",
+          "id": 2
+        },
+        {
+          "name": "传感器",
+          "id": 3
+        },
+        {
+          "name": "高级",
+          "id": 4
+        },
+        {
+          "name": "灯光",
+          "id": 5
+        },
+        {
+          "name": "其它",
+          "id": 6
+        }
+      ]
+    }
+  },
+  "keyboard": {
+    "key": {
+      "SelectButton": "请先选择按键",
+      "FunctionList": [
+        {
+          "option": "基本按键",
+          "value": 1
+        },
+        {
+          "option": "多媒体",
+          "value": 2
+        },
+        {
+          "option": "宏使用",
+          "value": 3
+        },
+        {
+          "option": "禁用",
+          "value": 4
+        }
+      ],
+      "DisableList": [
+        {
+          "option": "禁用",
+          "value": 0
+        },
+        {
+          "option": "启用",
+          "value": 2
+        }
+      ],
+      "macroHead": "宏名称",
+      "action": "动作",
+      "default": "默认：",
+      "current": "当前：",
+      "isRestoreDefault": "是否需要恢复默认？",
+      "MacroUse": "宏使用",
+      "UntilThisReleased": "循环直到此按键松开",
+      "UntilAnyPressed": "循环直到任意键按下",
+      "UntilThisPressed": "循环直到此按键再次按下",
+      "CycleTimes": "循环次数",
+      "keyboardKeyfunctions": [
+        {
+          "type": "0x00",
+          "value": "0x00",
+          "label": "禁用"
+        },
+        {
+          "type": "0x03",
+          "children": [
+            {
+              "value": "0x0183",
+              "label": "播放器"
+            },
+            {
+              "value": "0x00CD",
+              "label": "播放/暂停"
+            },
+            {
+              "value": "0x00B5",
+              "label": "下一曲"
+            },
+            {
+              "value": "0x00B6",
+              "label": "上一曲"
+            },
+            {
+              "value": "0x00B7",
+              "label": "停止播放"
+            },
+            {
+              "value": "0x00E2",
+              "label": "静音"
+            },
+            {
+              "value": "0x00E9",
+              "label": "音量加"
+            },
+            {
+              "value": "0x00EA",
+              "label": "音量减"
+            },
+            {
+              "value": "0x018A",
+              "label": "邮件"
+            },
+            {
+              "value": "0x0192",
+              "label": "计算器"
+            },
+            {
+              "value": "0x0194",
+              "label": "我的电脑"
+            },
+            {
+              "value": "0x0223",
+              "label": "主页"
+            },
+            {
+              "value": "0x0221",
+              "label": "搜索"
+            },
+            {
+              "value": "0x0225",
+              "label": "网页前进"
+            },
+            {
+              "value": "0x0224",
+              "label": "网页后退"
+            },
+            {
+              "value": "0x0226",
+              "label": "停止网页"
+            },
+            {
+              "value": "0x0227",
+              "label": "刷新"
+            },
+            {
+              "value": "0x022A",
+              "label": "收藏夹"
+            },
+            {
+              "value": "0x0070",
+              "label": "亮度-"
+            },
+            {
+              "value": "0x006F",
+              "label": "亮度+"
+            }
+          ]
+        },
+        {
+          "type": "0x05",
+          "children": [
+            {
+              "value": "0x0017",
+              "label": "恢复出厂设置"
+            },
+            {
+              "value": "0x0000",
+              "label": "蓝牙设备1"
+            },
+            {
+              "value": "0x0001",
+              "label": "蓝牙设备2"
+            },
+            {
+              "value": "0x0002",
+              "label": "蓝牙设备3"
+            },
+            {
+              "value": "0x0003",
+              "label": "2.4G通道"
+            },
+            {
+              "value": "0x0004",
+              "label": "灯光模式循环加"
+            },
+            {
+              "value": "0x0005",
+              "label": "灯光模式加"
+            },
+            {
+              "value": "0x0006",
+              "label": "灯光模式减"
+            },
+            {
+              "value": "0x0007",
+              "label": "灯光颜色循环"
+            },
+            {
+              "value": "0x0008",
+              "label": "灯光颜色加"
+            },
+            {
+              "value": "0x0009",
+              "label": "灯光颜色减"
+            },
+            {
+              "value": "0x000A",
+              "label": ""
+            },
+            {
+              "value": "0x000B",
+              "label": "灯光速度循环"
+            },
+            {
+              "value": "0x000C",
+              "label": "灯光速度加"
+            },
+            {
+              "value": "0x000D",
+              "label": "灯光速度减"
+            },
+            {
+              "value": "0x000E",
+              "label": "灯光亮度循环"
+            },
+            {
+              "value": "0x000F",
+              "label": "灯光亮度加"
+            },
+            {
+              "value": "0x0010",
+              "label": "灯光亮度减"
+            },
+            {
+              "value": "0x0011",
+              "label": "查看电量"
+            },
+            {
+              "value": "0x0012",
+              "label": "灯光开关"
+            },
+            {
+              "value": "0x0013",
+              "label": "FN Lock"
+            },
+            {
+              "value": "0x0014",
+              "label": "蓝牙通道"
+            },
+            {
+              "value": "0x0015",
+              "label": "有线通道"
+            },
+            {
+              "value": "0x0016",
+              "label": "清除蓝牙记录"
+            },
+            {
+              "value": "0x0017",
+              "label": "恢复初始化设置"
+            },
+            {
+              "value": "0x0018",
+              "label": "windows系统"
+            },
+            {
+              "value": "0x0019",
+              "label": "mac系统"
+            },
+            {
+              "value": "0x001A",
+              "label": "android系统"
+            },
+            {
+              "value": "0x001B",
+              "label": "iOS系统"
+            },
+            {
+              "value": "0x001C",
+              "label": "禁用ALT+TAB键"
+            },
+            {
+              "value": "0x001D",
+              "label": "禁用ALT+FN键"
+            },
+            {
+              "value": "0x001E",
+              "label": "禁用SHIFT+TAB键"
+            },
+            {
+              "value": "0x001F",
+              "label": "禁用WIN键"
+            },
+            {
+              "value": "0x0020",
+              "label": "矩阵其他常亮灯"
+            },
+            {
+              "value": "0x0021",
+              "label": "禁用WIN+APP键"
+            },
+            {
+              "value": "0x0022",
+              "label": "全键盘锁键"
+            },
+            {
+              "value": "0x0023",
+              "label": "Win系统的Copilot键"
+            },
+            {
+              "value": "0x0024",
+              "label": "灯带模式开关"
+            },
+            {
+              "value": "0x0025",
+              "label": "灯带模式循环"
+            },
+            {
+              "value": "0x0026",
+              "label": "灯带模式加"
+            },
+            {
+              "value": "0x0027",
+              "label": "灯带模式减"
+            },
+            {
+              "value": "0x0028",
+              "label": "灯带亮度循环"
+            },
+            {
+              "value": "0x0029",
+              "label": "灯带亮度加"
+            },
+            {
+              "value": "0x002A",
+              "label": "灯带亮度减"
+            },
+            {
+              "value": "0x002B",
+              "label": "灯带速度循环"
+            },
+            {
+              "value": "0x002C",
+              "label": "灯带速度加"
+            },
+            {
+              "value": "0x002D",
+              "label": "灯带速度减"
+            },
+            {
+              "value": "0x002E",
+              "label": "灯带亮度循环"
+            },
+            {
+              "value": "0x002F",
+              "label": "禁用WIN键"
+            },
+            {
+              "value": "0x0030",
+              "label": "灯带亮度减"
+            },
+            {
+              "value": "0x0031",
+              "label": "灯效模式循环减"
+            }
+          ]
+        },
+        {
+          "type": "0x06",
+          "children": [
+            {
+              "value": "0x01",
+              "label": "FN"
+            },
+            {
+              "value": "0x02",
+              "label": "MacFn"
+            },
+            {
+              "value": "0x03",
+              "label": "FN2"
+            }
+          ]
+        },
+        {
+          "type": "0x09",
+          "children": [
+            {
+              "value": "0x0001",
+              "label": "序列键1"
+            },
+            {
+              "value": "0x0002",
+              "label": "序列键2"
+            },
+            {
+              "value": "0x0003",
+              "label": "序列键3"
+            },
+            {
+              "value": "0x0004",
+              "label": "序列键4"
+            },
+            {
+              "value": "0x0005",
+              "label": "序列键5"
+            },
+            {
+              "value": "0x0006",
+              "label": "序列键6"
+            },
+            {
+              "value": "0x0007",
+              "label": "序列键7"
+            },
+            {
+              "value": "0x0008",
+              "label": "序列键8"
+            },
+            {
+              "value": "0x0009",
+              "label": "序列键9"
+            },
+            {
+              "value": "0x000A",
+              "label": "序列键10"
+            },
+            {
+              "value": "0x000B",
+              "label": "序列键11"
+            },
+            {
+              "value": "0x000C",
+              "label": "序列键12"
+            },
+            {
+              "value": "0x000D",
+              "label": "序列键13"
+            },
+            {
+              "value": "0x000E",
+              "label": "序列键14"
+            },
+            {
+              "value": "0x000F",
+              "label": "序列键15"
+            },
+            {
+              "value": "0x0010",
+              "label": "序列键16"
+            }
+          ]
+        },
+        {
+          "type": "0x0A",
+          "children": [
+            {
+              "value": "0x0001",
+              "label": "左键"
+            },
+            {
+              "value": "0x0002",
+              "label": "右键"
+            },
+            {
+              "value": "0x0004",
+              "label": "中键"
+            },
+            {
+              "value": "0x0010",
+              "label": "前进键"
+            },
+            {
+              "value": "0x0008",
+              "label": "后退键"
+            }
+          ]
+        }
+      ]
+    },
+    "light": {
+      "Brightness": "亮度",
+      "Speed": "速度",
+      "colorMode": "混彩模式",
+      "modeList": [
+        {
+          "option": "灯光模式",
+          "value": 0
+        },
+        {
+          "option": "音乐律动",
+          "value": 1
+        }
+      ],
+      "CustomColor": "自定义颜色",
+      "Preview": "预览",
+      "Preset": "预设",
+      "lightList": [
+        {
+          "option": "关闭灯光",
+          "value": "off"
+        },
+        {
+          "option": "川流不息",
+          "value": 0
+        },
+        {
+          "option": "飞流直下",
+          "value": 1
+        },
+        {
+          "option": "花开四季",
+          "value": 2
+        },
+        {
+          "option": "七彩变幻",
+          "value": 3
+        },
+        {
+          "option": "踏雪无痕",
+          "value": 4
+        },
+        {
+          "option": "呼吸",
+          "value": 5
+        },
+        {
+          "option": "正玄光波",
+          "value": 6
+        },
+        {
+          "option": "一触即发",
+          "value": 7
+        },
+        {
+          "option": "涟漪点点",
+          "value": 8
+        },
+        {
+          "option": "贪吃蛇",
+          "value": 9
+        },
+        {
+          "option": "恒亮",
+          "value": 10
+        }
+      ]
+    },
+    "macro": {
+      "MacroList": "宏列表",
+      "KeyList": "按键列表",
+      "StartRecord": "开始录制",
+      "StopRecord": "停止录制",
+      "DialogSaveMacroFirst": "请先保存宏",
+      "DialogStopRecordFirst": "请先停止宏录制",
+      "DialogMaxMacroKey": "宏按键个数已达上限",
+      "AutoDelay": "自动插入延时",
+      "DefaultDelay": "默认延时",
+      "InsertEvent": "插入事件",
+      "DialogSelectMacroFirst": "请先选择一个宏",
+      "InsertEventOptions": [
+        {
+          "command": 0,
+          "option": "按键按下"
+        },
+        {
+          "command": 1,
+          "option": "按键释放"
+        },
+        {
+          "command": 2,
+          "value": "0x040001",
+          "option": "左键"
+        },
+        {
+          "command": 3,
+          "value": "0x040002",
+          "option": "右键"
+        },
+        {
+          "command": 4,
+          "value": "0x040004",
+          "option": "中键"
+        },
+        {
+          "command": 5,
+          "value": "0x040010",
+          "option": "前进键"
+        },
+        {
+          "command": 6,
+          "value": "0x040008",
+          "option": "后退键"
+        }
+      ],
+      "transcribe": "录制"
+    },
+    "Settings": {
+      "Language": "语言",
+      "DeviceInfo": "设备信息",
+      "LightOffTimeOptions": [
+        {
+          "value": 1,
+          "option": "10秒"
+        },
+        {
+          "value": 3,
+          "option": "30秒"
+        },
+        {
+          "value": 6,
+          "option": "1分钟"
+        },
+        {
+          "value": 12,
+          "option": "2分钟"
+        },
+        {
+          "value": 18,
+          "option": "3分钟"
+        },
+        {
+          "value": 30,
+          "option": "5分钟"
+        },
+        {
+          "value": 60,
+          "option": "10分钟"
+        },
+        {
+          "value": 90,
+          "option": "15分钟"
+        }
+      ],
+      "ReportRates": [
+        {
+          "value": 8,
+          "rate": 125,
+          "option": "125Hz"
+        },
+        {
+          "value": 4,
+          "rate": 250,
+          "option": "250Hz"
+        },
+        {
+          "value": 2,
+          "rate": 500,
+          "option": "500Hz"
+        },
+        {
+          "value": 1,
+          "rate": 1000,
+          "option": "1000Hz"
+        },
+        {
+          "value": 16,
+          "rate": 2000,
+          "option": "2000Hz"
+        },
+        {
+          "value": 32,
+          "rate": 4000,
+          "option": "4000Hz"
+        },
+        {
+          "value": 64,
+          "rate": 8000,
+          "option": "8000Hz"
+        }
+      ],
+      "rate": "回报率",
+      "SleepTime": "休眠时间",
+      "RestoreDefault": "恢复默认",
+      "RestoreDefaultTips": "恢复出厂设置",
+      "isRestoreDefault": "是否需要恢复默认？"
+    },
+    "update": {
+      "Upgrade": "固件更新",
+      "newTips": "当前是最新版本",
+      "keyboardFirmwareVersion": "接收器固件版本",
+      "FirmwareVersion": "键盘固件版本",
+      "UpgradeTips": "发现新固件，请及时更新！",
+      "DialogUpgradeRead": "我已阅读",
+      "DialogUpgradeStart": "开始升级",
+      "DialogUpgradeSuccess": "升级成功",
+      "DialogUpgradeSuccessTips": "设备完成升级\n",
+      "DialogUpgradeFail": "升级失败",
+      "DialogUpgradeFirst": "有设备升级失败，请再继续升级，否则设备可能无法使用",
+      "upgradeTips": "请退出到主页，连接有线模式进行更新。\n（注意：必须先拔掉接收器，再进行升级！）",
+      "DialogUpgradeTips": "温馨提示: \n1.在升级过程中，请勿移除设备或刷新网页。",
+      "DialogUpgradeOperation": "请按照以下步骤操作，进行固件升级:\n1.在升级过程中，请先拔掉接收器。\n2.点击“开始升级”，浏览器左上角弹出弹框。\n3.选择<span style='color:red;font-weight:bold'>“未知设备(3554:F808)”</span>，点击“连接”。\n4.开始进入升级界面。",
+      "DialogUpgradeUpgrading": "设备正在进行升级\n请注意:升级过程中，请勿移除设备，以免造成升级失败"
+    },
+    "pair": {
+      "Pair": "配对",
+      "PairTool": "配对工具",
+      "DialogPairTips": "请操作键盘进入配对状态（先切至无线挡位，同时按Fn+4组合键长按3S，直至信号灯蓝灯慢闪），并靠近接收器点击“开始配对”或按键盘的空格键"
+    },
+    "infoTips": {
+      "DialogOffline": "无线设备处于离线状态，请先唤醒设备或打开电源",
+      "DialogUpdating": "请稍等，正在同步设置",
+      "DialogConfigError": "导入的配置有误",
+      "DialogEConfigMismatch": "导入的配置和该设备不匹配"
+    },
+    "common": {
+      "Cancel": "取消",
+      "OK": "确定",
+      "Save": "保存",
+      "keyboardTabList": [
+        {
+          "option": "按键",
+          "value": 1
+        },
+        {
+          "option": "RGB",
+          "value": 2
+        },
+        {
+          "option": "宏",
+          "value": 3
+        },
+        {
+          "option": "设置",
+          "value": 4
+        }
+      ],
+      "DialogImporting": "正在切换配置中，请稍后",
+      "DialogShortcutKeyTips": "请输入单键",
+      "NewConfiguration": "新建配置文件",
+      "sameTips": "已有一个同名配置项！",
+      "seleConfigTips": "是否需要切换配置？",
+      "deleteConfigTips": "是否删除当前配置？",
+      "DialogExportName": "请输入文件名称"
+    }
+  }
+}

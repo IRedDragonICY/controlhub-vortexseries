@@ -1,0 +1,133 @@
+/* 亮色主题 */
+html[data-theme="light"] {
+  /* 主题色 */
+  --theme-color: #fff;
+
+  --fonts-color: rgb(107, 107, 107);
+  --fonts-default-color: #2948ff;
+  --fonts-hover-color: #aab6ff;
+  --fonts-active-color: #8690fd;
+  --font-fixed-color: #6b6b6b;
+
+  --bg-color: #d8dee8;
+
+  --fonts-size: 16px;
+
+  --head-font-color: #262626;
+  --hover-color: rgba(207, 207, 207, 0.8);
+  --bg-popup-color: #f1f2f4;
+  --close-bg-color: #c4c4c4;
+  --sele-bg-color: #f3f3f3;
+  --scroll-bg-color: #c3c3c3;
+  --line-color: #e7e7e7;
+  --border-color: rgba(207, 207, 207, 0.8);
+  --line-bg-color: #6b6b6b;
+
+  --min-card-color: #e6e7ea;
+}
+
+/* 暗色主题 */
+html[data-theme="dark"] {
+  --theme-color: #494a4e;
+
+  --fonts-color: #fff;
+  --fonts-default-color: #316cff; /* #316cff */
+  --fonts-hover-color: #316cff;
+  --fonts-active-color: #316cff;
+  --font-fixed-color: #6b6b6b;
+
+  --bg-color: #1d1e20;
+
+  --fonts-size: 16px;
+  
+  --head-font-color: #fff;
+  --hover-color: #dbdbdb;
+  --bg-popup-color: #484a50;
+  --close-bg-color: #fff;
+  --sele-bg-color: #484a50;
+  --scroll-bg-color: #484a50;
+  --line-color: #b4b4b4;
+  --border-color: #b4b4b4;
+  --line-bg-color: #e7e7e7;
+
+  --min-card-color: #6f737a;
+}
+
+/* 按钮相关 */
+.btns {
+  width: 102px;
+  height: 38px;
+  border-radius: 4px;
+  font-size: 18px;
+  box-sizing: border-box;
+  color: var(--fonts-color);
+  background-color: var(--fonts-hover-color);
+  transition: all 0.2s;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  white-space: nowrap;
+}
+.btns:hover {
+  border: 1px solid var(--fonts-hover-color);
+  font-size: 19px;
+}
+.btns:active {
+  background-color: var(--fonts-active-color);
+  color: var(--fonts-color);
+}
+.cancels {
+  background-color: var(--bg-color);
+  color: var(--fonts-color);
+}
+.min-btn {
+  width: 64px;
+  height: 26px;
+  /* margin-right: 12px; */
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--fonts-color);
+  box-sizing: border-box;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background-color: transparent;
+  cursor: pointer;
+  font-size: 16px;
+}
+.min-btn:hover {
+  border-color: var(--fonts-default-color);
+  background-color: var(--bg-color);
+}
+
+.min-btn:active {
+  color: var(--theme-color);
+  background-color: var(--fonts-hover-color);
+}
+.no-click {
+  cursor: no-drop !important;
+  background-color: rgba(220, 220, 220, 0.5);
+}
+
+/* input相关 */
+.my-input {
+  min-width: 80px;
+  height: 40px;
+  box-sizing: border-box;
+  border: 1px solid var(--fonts-color);
+  padding: 0 8px;
+  color: var(--fonts-color);
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: transparent;
+}
+.my-input:hover {
+  background-color: var(--bg-color);
+  border-color: var(--fonts-hover-color);
+}
+.my-input:focus {
+  background-color: transparent;
+  border-color: var(--fonts-hover-color);
+}
